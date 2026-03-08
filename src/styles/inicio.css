@@ -1,0 +1,491 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap');
+
+body {
+  background-image: url(../imgs/fondo.png);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor principal ocupa todo el ancho */
+.cuerpo {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.titulo {
+  font-family: letra;
+  font-size: 120px; /* reducido para tamaño más legible */
+  color: aliceblue;
+  height: auto;
+  white-space: nowrap;
+}
+
+.contenedorCarta,
+.contenedorInfo {
+  width: 88%;
+  margin: 20px auto;
+  padding: 60px 80px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 50px; /* reducido a tamaño moderado */
+  line-height: 1.6;
+  background-color: #fffdf7;
+  border-radius: 50px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9);
+  text-align: center;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.estrellas {
+  position: absolute;
+  width: 200%;
+  height: 500%;
+  /* Aqui se ven las estrellas solo en la mitad de ma pantalla */
+  top: -50%;
+  left: -50%;
+  background-image: radial-gradient(white 3px, transparent 2px);
+  background-size: 50px 50px;
+  animation: moverEstrellas 3s linear infinite;
+  opacity: 0.3;
+}
+
+@keyframes moverEstrellas {
+  from {
+    transform: translate(0, 0);
+  }
+
+  to {
+    transform: translate(-400px, 400px);
+  }
+}
+
+
+@font-face {
+  font-family: letra;
+  src: url(../fonts/hfpoet/HFPoet.ttf);
+}
+
+
+
+
+
+
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  /* Centrar los links */
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.nav-logo {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 500px; /* reducido un poco */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 0 45px rgba(0, 234, 255, 0.7));
+  z-index: 1001;
+}
+
+.nav-logo:hover {
+  transform: scale(1.05);
+}
+
+.navegador {
+  position: fixed;
+  top: 40px;
+  /* Bajado de la parte superior */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 95%;
+  /* Un poco más estrecho para el efecto flotante */
+  height: 260px;
+  /* Aumentado de 220px */
+  padding: 0 80px;
+  box-sizing: border-box;
+  border-radius: 50px;
+  /* Más redondeado para el tamaño mayor */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg,
+      rgba(10, 15, 40, 0.94),
+      rgba(20, 30, 70, 0.85));
+  backdrop-filter: blur(20px) saturate(1.8);
+  -webkit-backdrop-filter: blur(20px) saturate(1.8);
+
+  border: 3px solid rgba(0, 234, 255, 0.3);
+  /* Borde más visible */
+  box-shadow: 0 25px 90px rgba(0, 0, 0, 0.8);
+
+  z-index: 1000;
+  font-family: letra;
+}
+
+/* LINKS del navegador */
+.navegador a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 80px;
+  /* aumento leve para navegación */
+  font-family: letra;
+  letter-spacing: 3px;
+  padding: 10px 30px;
+  border-radius: 20px;
+  position: relative;
+  transition: all 0.35s ease;
+}
+
+/* Línea animada debajo del link */
+.navegador a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, #00eaff, transparent);
+  transition: width 0.35s ease;
+  border-radius: 2px;
+}
+
+.navegador a:hover {
+  color: #00eaff;
+  text-shadow: 0 0 20px rgba(0, 234, 255, 0.5);
+  background: rgba(0, 234, 255, 0.1);
+}
+
+.navegador a:hover::after {
+  width: 80%;
+}
+
+/* Botón cerrar sesión dentro del nav */
+.navegador button {
+  font-family: initial;
+  font-size: 50px; /* disminuido un poco */
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.08);
+  border: 4px solid rgba(255, 255, 255, 0.2);
+  padding: 20px 50px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  margin-left: 40px;
+}
+
+.navegador button:hover {
+  background: rgba(255, 80, 100, 0.2);
+  border-color: rgba(255, 80, 100, 0.5);
+  color: #ff5a6e;
+  text-shadow: 0 0 10px rgba(255, 80, 100, 0.3);
+  box-shadow: 0 0 15px rgba(255, 80, 100, 0.15);
+}
+
+
+/* Estilos para componentes adicionales (ajustados a tamaño gigante) */
+.apadrinar,
+.preguntas,
+.mapa,
+.quiz,
+.contacto {
+  width: 88%;
+  margin: 40px auto;
+  padding: 60px 80px;
+  background-color: rgba(10, 15, 40, 0.92);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 50px;
+  border: 3px solid rgba(0, 234, 255, 0.3);
+  color: white;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.apadrinar h2,
+.preguntas h2,
+.mapa h2,
+.quiz h2,
+.contacto h2 {
+  font-family: letra;
+  font-size: 100px;
+  color: #00eaff;
+  margin-bottom: 40px;
+  text-shadow: 0 0 20px rgba(0, 234, 255, 0.5);
+}
+
+.apadrinar p,
+.preguntas p,
+.mapa p,
+.quiz p,
+.quiz label,
+.contacto p {
+  font-family: 'Outfit', sans-serif;
+  font-size: 70px;
+  line-height: 1.4;
+  margin-bottom: 30px;
+}
+
+.contenedor-pinguinos {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.card-pinguino {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 60px;
+  border-radius: 50px;
+  width: 600px;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card-pinguino:hover {
+  transform: translateY(-15px) scale(1.02);
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #00eaff;
+  box-shadow: 0 0 40px rgba(0, 234, 255, 0.3);
+}
+
+.card-pinguino h3 {
+  color: #00eaff;
+  font-size: 90px;
+  margin-bottom: 30px;
+  font-family: letra;
+}
+
+.card-pinguino p {
+  font-family: 'Outfit', sans-serif;
+  font-size: 70px;
+  margin: 15px 0;
+}
+
+button {
+  background: linear-gradient(135deg, #00eaff, #008eb3);
+  border: none;
+  padding: 40px 80px;
+  border-radius: 30px;
+  color: #0a0f28;
+  font-weight: bold;
+  font-size: 60px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-family: 'Outfit', sans-serif;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 50px rgba(0, 234, 255, 0.6);
+  color: white;
+}
+
+.botones-mapa,
+.opciones-quiz {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+input,
+textarea {
+  padding: 40px 60px;
+  border-radius: 30px;
+  border: 3px solid rgba(0, 234, 255, 0.5);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  width: 80%;
+  margin-right: 30px;
+  font-size: 60px;
+  font-family: 'Outfit', sans-serif;
+}
+
+textarea {
+  height: 300px;
+  resize: vertical;
+}
+
+label {
+  display: block;
+  font-size: 60px;
+  margin-bottom: 20px;
+  color: #00eaff;
+  font-family: 'Outfit', sans-serif;
+  text-align: left;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.lista-preguntas h3 {
+  font-size: 80px;
+  color: #00eaff;
+  margin: 60px 0 30px;
+  font-family: letra;
+}
+
+.lista-preguntas ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 50px;
+}
+
+.lista-preguntas li {
+  background: rgba(255, 255, 255, 0.08);
+  margin: 30px 0;
+  padding: 50px;
+  border-radius: 30px;
+  text-align: left;
+  border-left: 15px solid #00eaff;
+  font-size: 60px;
+  font-family: 'Outfit', sans-serif;
+}
+
+.resultado-quiz h3 {
+  font-size: 90px;
+  color: #fff;
+  background: rgba(0, 234, 255, 0.2);
+  padding: 40px;
+  border-radius: 40px;
+  display: inline-block;
+  margin-top: 40px;
+}
+
+/* Flujo de Apadrinar */
+.form-apadrinar,
+.confirmacion-donacion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.botones-apadrinar {
+  display: flex;
+  gap: 50px;
+  margin-top: 50px;
+}
+
+.form-apadrinar h3,
+.confirmacion-donacion h3 {
+  font-size: 90px;
+  color: #00eaff;
+  font-family: letra;
+}
+
+.bloqueo-login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  padding: 60px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 40px;
+  margin-top: 40px;
+}
+
+.bloqueo-login p {
+  font-size: 60px !important;
+  color: #fff;
+  max-width: 1200px;
+  line-height: 1.4;
+}
+
+/* Footer Gigante */
+.footer {
+  width: 100%;
+  background: rgba(10, 15, 40, 0.98);
+  backdrop-filter: blur(20px);
+  padding: 150px 0 80px;
+  margin-top: 200px;
+  color: white;
+  border-top: 3px solid rgba(0, 234, 255, 0.2);
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 100px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.footer-seccion {
+  flex: 1;
+  min-width: 600px;
+  text-align: left;
+}
+
+.footer-seccion h3,
+.footer-seccion h4 {
+  font-family: letra;
+  font-size: 80px;
+  color: #00eaff;
+  margin-bottom: 50px;
+  text-shadow: 0 0 20px rgba(0, 234, 255, 0.4);
+}
+
+.footer-seccion p {
+  font-family: 'Outfit', sans-serif;
+  font-size: 55px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.footer-seccion ul {
+  list-style: none;
+  padding: 0;
+}
+
+
+
+.footer-seccion a:hover {
+  color: #00eaff;
+  padding-left: 20px;
+  text-shadow: 0 0 15px rgba(0, 234, 255, 0.5);
+}
+
+.footer-copy {
+  margin-top: 120px;
+  text-align: center;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+  padding-top: 10px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 50px;
+  opacity: 0.6;
+}

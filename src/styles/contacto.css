@@ -1,0 +1,63 @@
+.contacto-page {
+    width: 100%;
+    padding: 320px 20px 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.contacto-card {
+    width: 65%;
+    min-height: 950px;
+    margin: 40px auto;
+    padding: 80px 100px;
+    background: rgba(255, 253, 247, 0.45);
+    backdrop-filter: blur(20px);
+    border-radius: 70px;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255, 255, 255, 0.25);
+}
+
+.contacto-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 130px;
+    color: #0a0f28;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.info-contacto {
+    font-size: 70px;
+    color: #0a0f28;
+    margin: 20px 0;
+    width: 85%;
+    text-align: left;
+    padding: 20px 35px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 15px;
+    border-left: 10px solid #00eaff;
+}
+
+.info-contacto strong {
+    color: #008fb3;
+    margin-right: 15px;
+    text-transform: uppercase;
+   
+}
+
+
+.texto{
+ font-size:70px;
+ color: #0a0f28;
+ margin-bottom:80px;
+ text-align:center;
+}

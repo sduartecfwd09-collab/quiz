@@ -1,0 +1,126 @@
+body {
+  /* zoom down to 30% for a significantly smaller view */
+  zoom: 0.3;
+  -moz-transform: scale(0.3);
+  -moz-transform-origin: 0 0;
+}
+
+#root {
+  max-width: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* reset overflow to normal */
+body, html {
+  width: auto;
+  height: auto;
+  overflow: auto;
+}
+
+/* base font sizing restored to normal */
+html {
+  font-size: 100%; /* 16px default */
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* SweetAlert2 Custom Styling */
+.swal-custom-popup {
+  width: 95% !important;
+  max-width: 1000px !important; /* ancho máximo aumentado */
+  /* Limitar máximo a algo más razonable */
+  min-width: 600px !important; /* ancho mínimo aumentado */
+  border-radius: 40px !important;
+  padding: 4rem 3rem !important;
+  /* Padding equilibrado */
+  background-color: #fffdf7 !important;
+  border: 10px solid #00eaff !important;
+  /* Borde más estético */
+  box-shadow: 0 0 50px rgba(0, 234, 255, 0.4) !important;
+}
+
+.swal-custom-title {
+  font-family: 'Outfit', sans-serif !important;
+  font-size: clamp(50px, 8vw, 85px) !important; /* tamaño aumentado */
+  color: #0a0f28 !important;
+  margin-bottom: 20px !important;
+  line-height: 1.2 !important;
+}
+
+.swal-custom-content,
+.swal2-html-container {
+  font-family: 'Outfit', sans-serif !important;
+  font-size: clamp(34px, 5vw, 50px) !important; /* contenido más grande */
+  color: #444 !important;
+  margin-bottom: 40px !important;
+  line-height: 1.4 !important;
+  font-weight: 500 !important;
+  display: block !important;
+}
+
+.swal-custom-button {
+  font-family: 'Outfit', sans-serif !important;
+  font-size: clamp(28px, 5vw, 45px) !important; /* botones más grandes */
+  padding: 1.5rem 3rem !important;
+  border-radius: 20px !important;
+  margin: 15px !important;
+  min-width: 150px !important;
+}
+
+.swal2-icon {
+  transform: scale(2.5) !important; /* icono más grande */
+  margin-top: 40px !important;
+  margin-bottom: 40px !important;
+}
+
+/* general button styles for better readability */
+button {
+  font-family: 'Outfit', sans-serif !important;
+  font-weight: bold !important;
+  color: #0a0f28 !important;
+}
+/* preserve navbar button contrast */
+.navegador button {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-family: 'Outfit', sans-serif !important;
+}

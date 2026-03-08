@@ -1,0 +1,119 @@
+{
+  "usuario": [
+    {
+      "id": "9bef",
+      "nombre": "saraí",
+      "contrasena": "987654321",
+      "email": "sduartecfwd09@gmail.com",
+      "rol": "Administrador"
+    },
+    {
+      "nombre": "Camilo",
+      "email": "cami@gmail.com",
+      "contrasena": "241219",
+      "rol": "Administrador",
+      "id": "792d"
+    },
+    {
+      "nombre": "Génesis",
+      "email": "gene@gmail.com",
+      "contrasena": "01987654321",
+      "rol": "usuario",
+      "id": "35d4"
+    },
+    {
+      "nombre": "Estelar",
+      "email": "estrellita@gmail.com",
+      "contrasena": "ruth1234",
+      "rol": "usuario",
+      "id": "1b25"
+    },
+    {
+      "id": "2dae",
+      "nombre": "Pepe",
+      "contrasena": "1098765",
+      "email": "pepe@gmail.com",
+      "rol": "usuario"
+    },
+    {
+      "id": "29eb",
+      "nombre": "Mauricio",
+      "contrasena": "mau321",
+      "email": "mauri@gmail.com",
+      "rol": "usuario"
+    }
+  ],
+  "pinguinos": [
+    {
+      "id": "1",
+      "nombre": "Luna",
+      "edad": "4",
+      "lugar": "Antártida",
+      "imagen": "🐧"
+    },
+    {
+      "id": "2",
+      "nombre": "Nico",
+      "edad": "2",
+      "lugar": "Chile",
+      "imagen": "🐧"
+    },
+    {
+      "id": "3",
+      "nombre": "Milo",
+      "edad": "3",
+      "lugar": "Argentina",
+      "imagen": "🐧"
+    },
+    {
+      "id": "fe87",
+      "nombre": "Pablo",
+      "edad": "5",
+      "lugar": "Africa",
+      "imagen": "🐧"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "030b",
+      "usuario": "Camilo",
+      "usuarioId": "792d",
+      "pregunta": "¿Cuánto mide un pingüino?",
+      "respuesta": "Los pingüinos varían enormemente de tamaño según la especie, midiendo desde unos 40 cm (pingüino pequeño o azul) hasta 115-130 cm de altura en el caso del pingüino emperador.",
+      "fecha": "7/3/2026"
+    },
+    {
+      "id": "0920",
+      "usuario": "Génesis",
+      "usuarioId": "35d4",
+      "pregunta": "¿Se puede tener a un pingüino de mascota?\n",
+      "respuesta": "No, no se puede ni es recomendable tener un pingüino como mascota. Son animales salvajes con necesidades de hábitat extremas, dietas especializadas (se alimentan 100% de mariscos) y producen desechos constantes, lo que hace imposible su cuidado doméstico. Además, es ilegal en la mayoría de los lugares.",
+      "fecha": "7/3/2026"
+    },
+    {
+      "id": "a52e",
+      "usuario": "Estelar",
+      "usuarioId": "1b25",
+      "pregunta": "¿Cuánto tiempo vive un pingüino?",
+      "respuesta": "La esperanza de vida de un pingüino varía según la especie, situándose generalmente entre los 10 y 20 años en libertad.",
+      "fecha": "7/3/2026"
+    }
+  ],
+  "contacto": [
+    {
+      "tipo": "Email",
+      "valor": "contacto@ecocanto.com",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "tipo": "Teléfono",
+      "valor": "+1 234 567 8900"
+    },
+    {
+      "id": "3",
+      "tipo": "Dirección",
+      "valor": "Av. Pingüino 123, Antártida"
+    }
+  ]
+}

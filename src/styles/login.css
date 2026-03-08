@@ -1,0 +1,87 @@
+.login-page {
+    width: 100%;
+    padding: 320px 20px 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    /* Adjust for navbar */
+}
+
+.login-card {
+    width: 65%;
+    /* Un poco más ancha que antes (50%) */
+    min-height: 950px;
+    /* Un poco más alta que antes (800px) */
+    margin: 40px auto;
+    padding: 80px 100px;
+    background: rgba(255, 253, 247, 0.45);
+    /* Más transparente (45% opacidad) */
+    backdrop-filter: blur(20px);
+    /* Desenfoque más intenso para compensar la transparencia */
+    border-radius: 70px;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    align-items: center;
+    justify-content: center;
+    /* Centrar contenido dentro de la altura */
+    border: 3px solid rgba(255, 255, 255, 0.25);
+}
+
+.login-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 120px;
+    color: #0a0f28;
+    /* Contrast with paper color */
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.login-input {
+    font-size: 55px;
+    /* Aumentado de 40px */
+    padding: 30px;
+    /* Aumentado de 20px */
+    border-radius: 20px;
+    width: 85%;
+    border: 3px solid rgba(0, 0, 0, 0.2);
+    /* Borde más oscuro para contraste */
+    background: rgba(255, 255, 255, 0.6);
+    /* Fondo más claro para que el negro resalte */
+    color: #000000;
+    /* Texto Negro */
+    transition: all 0.3s;
+}
+
+.login-input::placeholder {
+    color: rgba(0, 0, 0, 0.5);
+    /* Placeholder Negro suave */
+    font-size: 50px;
+}
+
+.login-button {
+    font-family: 'Outfit', sans-serif;
+    font-size: 75px;
+    /* Aumentado de 50px */
+    padding: 35px 80px;
+    /* Aumentado */
+    margin-top: 30px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #00eaff, #008fb3);
+    color: #0a0f28;
+    border: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 234, 255, 0.3);
+}
+
+.login-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 234, 255, 0.3);
+}
